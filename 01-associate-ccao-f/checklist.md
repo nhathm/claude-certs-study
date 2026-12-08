@@ -8,14 +8,14 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 | Domain | Trọng số | Số mục | Đã xong |
 |---|---|---|---|
 | D0 Chuẩn bị thi | – | 8 | 0 |
-| D1 Prompting & Task Execution | 14% | 23 | 0 |
-| D2 Output Evaluation & Validation | 21% | 20 | 0 |
+| D1 Prompting & Task Execution | 14% | 23 | 11 |
+| D2 Output Evaluation & Validation | 21% | 20 | 1 |
 | D3 Product & Model Selection | 12% | 15 | 0 |
 | D4 Workflow Integration & Solution Design | 16% | 12 | 0 |
 | D5 Configuration & Knowledge Mgmt | 12% | 10 | 0 |
 | D6 Governance, Risk & Responsible Use | 15% | 15 | 0 |
 | D7 Troubleshooting & Optimization | 10% | 13 | 0 |
-| **Tổng** | 100% | **116** | **0** |
+| **Tổng** | 100% | **116** | **12** |
 
 ---
 
@@ -42,28 +42,28 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 ## D1 Prompting & Task Execution (14%)
 
 ### 1.1 Cấu trúc prompt
-- [ ] 1.1.1 Đủ 4 phần: context, instructions, constraints, expected output · [YT 3:57](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=237s) · [Docs: Be clear and direct](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct) · [AF: Effective prompting](https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques)
+- [x] 1.1.1 Đủ 4 phần: context, instructions, constraints, expected output _(ghi chú 08/12: Prompting 101 dùng khung chi tiết hơn, 8 phần, xem `lessons/d1-prompt-structure-8-parts.md`)_ · [YT 3:57](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=237s) · [Docs: Be clear and direct](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct) · [AF: Effective prompting](https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques)
 - [ ] 1.1.2 Nêu rõ mục tiêu và người đọc (audience) · [YT 5:40](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=340s)
-- [ ] 1.1.3 Đưa ví dụ mẫu (few-shot) để định hình output · [YT 13:07](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=787s) · [Docs: Multishot](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting)
-- [ ] 1.1.4 Tách dữ liệu và chỉ dẫn bằng XML tag hoặc heading · [Docs: XML tags](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags) · [YT 8:47](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=527s)
-- [ ] 1.1.5 Chỉ định format: độ dài, cấu trúc, giọng văn · [YT 20:04](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=1204s) · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
-- [ ] 1.1.6 Gán vai trò (role) khi có ích · [Docs: mục Give Claude a role](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct)
+- [x] 1.1.3 Đưa ví dụ mẫu (few-shot) để định hình output · [YT 13:07](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=787s) · [Docs: Multishot](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting)
+- [x] 1.1.4 Tách dữ liệu và chỉ dẫn bằng XML tag hoặc heading · [Docs: XML tags](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags) · [YT 8:47](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=527s)
+- [x] 1.1.5 Chỉ định format: độ dài, cấu trúc, giọng văn · [YT 20:04](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=1204s) · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
+- [x] 1.1.6 Gán vai trò (role) khi có ích · [Docs: mục Give Claude a role](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct)
 
 ### 1.2 Description (4D) · [AF: Description](https://www.anthropic.com/ai-fluency/description)
-- [ ] 1.2.1 Product description: output, format, audience, style
-- [ ] 1.2.2 Process description: các bước Claude nên làm
-- [ ] 1.2.3 Performance description: cách Claude hành xử khi cộng tác
+- [x] 1.2.1 Product description: output, format, audience, style
+- [x] 1.2.2 Process description: các bước Claude nên làm
+- [x] 1.2.3 Performance description: cách Claude hành xử khi cộng tác
 
 ### 1.3 Delegation (4D) · [AF: Delegation](https://www.anthropic.com/ai-fluency/ai-fluency-delegation)
 - [ ] 1.3.1 Problem awareness: hiểu rõ mục tiêu và khối lượng việc
 - [ ] 1.3.2 Platform awareness: AI làm được gì, không làm được gì · [AF: What is GenAI](https://www.anthropic.com/ai-fluency/deep-dive-1-what-is-generative-ai)
 - [ ] 1.3.3 Task delegation: chia việc giữa người và AI · [AF: Applying Delegation](https://www.anthropic.com/ai-fluency/applying-delegation)
-- [ ] 1.3.4 3 chế độ: Automation, Augmentation, Agency · [AF: Framework](https://www.anthropic.com/ai-fluency/overview)
+- [x] 1.3.4 3 chế độ: Automation, Augmentation, Agency · [AF: Framework](https://www.anthropic.com/ai-fluency/overview)
 
 ### 1.4 Chia nhỏ task · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
-- [ ] 1.4.1 Tách task lớn thành các bước nối tiếp
+- [x] 1.4.1 Tách task lớn thành các bước nối tiếp
 - [ ] 1.4.2 Yêu cầu outline/plan trước khi làm chi tiết
-- [ ] 1.4.3 Cho Claude suy luận từng bước trước khi kết luận · [Docs: Chain of thought](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought)
+- [x] 1.4.3 Cho Claude suy luận từng bước trước khi kết luận · [Docs: Chain of thought](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought)
 
 ### 1.5 Lặp & cải thiện · [Docs: Intro to prompting](https://docs.claude.com/en/docs/intro-to-prompting)
 - [ ] 1.5.1 Chẩn đoán output yếu: thiếu context, constraint hay ví dụ · [YT 15:55](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=955s)
@@ -103,7 +103,7 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 - [ ] 2.4.1 Product discernment: chất lượng output
 - [ ] 2.4.2 Process discernment: cách Claude suy luận ra kết quả
 - [ ] 2.4.3 Performance discernment: cách Claude hành xử khi cộng tác
-- [ ] 2.4.4 Vòng lặp Description ↔ Discernment
+- [x] 2.4.4 Vòng lặp Description ↔ Discernment
 
 ### 2.5 Tinh chỉnh & trình bày
 - [ ] 2.5.1 So sánh, biên tập nhiều phiên bản output

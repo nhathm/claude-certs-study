@@ -7,7 +7,7 @@ Chỉ ghi link đã kiểm chứng. Mục ⚠️ là bên thứ ba, không chín
 | Khoá | Link | Dùng cho |
 |---|---|---|
 | Claude 101 | https://anthropic.skilljar.com/ | Associate (D3, D5) |
-| AI Fluency: Framework & Foundations (14 bài, ~1,1 giờ video) | https://anthropic.skilljar.com/ai-fluency-framework-foundations | Associate (D1, D2, D4, D6) |
+| AI Fluency: Framework & Foundations (Skilljar hiển thị **15 bài** khi Rio vào học 24/11, gồm cả Conclusion, Certificate, Additional activities; số "14 bài" ghi trước đó từ trang giới thiệu) | https://anthropic.skilljar.com/ai-fluency-framework-foundations | Associate (D1, D2, D4, D6) |
 | Building with the Claude API | https://anthropic.skilljar.com/ | Developer, Architect |
 | Introduction to Model Context Protocol | https://anthropic.skilljar.com/ | Developer, Architect |
 | Claude Code in Action | https://anthropic.skilljar.com/ | Architect |

@@ -42,6 +42,8 @@ Hai vòng lồng nhau: Description và Discernment chạy bên trong công việ
 - **XML tag**: tách dữ liệu khỏi chỉ dẫn, nhất là khi dán tài liệu dài.
 - **Role**: chỉ dùng khi vai trò thực sự thay đổi cách trả lời.
 
+> Bản chi tiết hơn theo Prompting 101 (8 phần: task context, tone, background data, detailed task & rules, examples, immediate task, thinking, output format): xem `d1-prompt-structure-8-parts.md`.
+
 ## 4. Description: 3 lớp
 
 | Lớp | Mô tả | Ví dụ |
