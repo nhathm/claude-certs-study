@@ -12,6 +12,8 @@ _Trạng thái: chưa bắt đầu. Học sau Developer._
 | Hiệu lực | 12 tháng; gia hạn đúng hạn là bài đánh giá miễn phí |
 | Exam guide | Bản 07/2026, tải trên Partner Academy (có task statements, câu mẫu, bài tập) |
 
+> Đợt cập nhật 07/12/2026 **không** đổi đề CCAR-F (vẫn 60 câu, 5 domain).
+
 ## 5 domain
 
 | # | Domain | Trọng số |

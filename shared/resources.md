@@ -41,5 +41,8 @@ Chỉ ghi link đã kiểm chứng. Mục ⚠️ là bên thứ ba, không chín
 ## ⚠️ Bên thứ ba (luyện thêm, không đảm bảo sát đề)
 
 - claudecertificationguide.com: trang ôn và mock exam không chính thức.
-- open-exam-prep.com/study-guides/anthropic-ccao-f: tóm tắt format CCAO-F (60 câu, 120 phút, 720/1000, $99) và câu luyện tập không chính thức.
+- Thay đổi đề từ 07/12/2026, so sánh guide cũ/mới: https://www.timolabs.dev/claude-certification-exam-changes
+- Breakdown 6 domain + 21 kỹ năng CCAO-F (guide v1.1): https://preporato.com/blog/ccao-f-exam-domains-complete-breakdown-2026
+- certmadeeasy.com/blog/claude-exam-update-december-2026: tóm tắt cập nhật 07/12 cho CCAO-F, CCDV-F, CCAR-P, CCDV-P.
+- open-exam-prep.com/study-guides/anthropic-ccao-f: _(theo guide cũ 60 câu)_ tóm tắt format CCAO-F (60 câu, 120 phút, 720/1000, $99) và câu luyện tập không chính thức.
 - Nhận xét người đã thi (LinkedIn, 11/2026): CCAO-F dễ nhất trong 4 bài nhưng gây ức chế vì nhiều đáp án nghe đều đúng; thi phán đoán tình huống chứ không phải hướng dẫn sử dụng.
