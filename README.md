@@ -11,7 +11,8 @@ claude-certs-study/
 ├── STATUS.md                     # Trạng thái tổng: đang học cert nào, bài nào, bước tiếp theo
 ├── shared/
 │   ├── certifications-overview.md  # So sánh 4 cert, điều kiện đăng ký, thứ tự học
-│   └── resources.md                # Nguồn học chung (Academy, docs, YouTube)
+│   ├── resources.md                # Nguồn học chung (Academy, docs, YouTube)
+│   └── agents-workflows.md         # Workflow vs agent, trigger, thay đổi API (prefill)
 ├── 01-associate-ccao-f/          # Claude Certified Associate – Foundations
 ├── 02-developer-ccdv-f/          # Claude Certified Developer – Foundations
 ├── 03-architect-ccar-f/          # Claude Certified Architect – Foundations

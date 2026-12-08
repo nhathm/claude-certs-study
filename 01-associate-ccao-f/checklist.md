@@ -1,34 +1,35 @@
 # Checklist kiến thức Associate (CCAO-F)
 
 Tick `[x]` khi học xong. Thêm mức tự tin sau mục: 🟢 cao · 🟡 TB · 🔴 thấp.
+_Mức tự tin ghi ngày 08/12 là Claude ước lượng từ bài tập và câu hỏi trong thread "học Claude cert & hỏi đáp" (24–25/11); Rio chỉnh lại nếu khác. Mục không có dấu màu là tick từ thread khác, chưa ghi mức tự tin._
 Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101 trên YouTube, **Docs** = platform.claude.com prompt engineering.
 
 ## Tiến độ
 
 | Domain | Trọng số | Số mục | Đã xong |
 |---|---|---|---|
-| D0 Chuẩn bị thi | – | 8 | 0 |
-| D1 Prompting & Task Execution | 14% | 23 | 11 |
-| D2 Output Evaluation & Validation | 21% | 20 | 1 |
-| D3 Product & Model Selection | 12% | 15 | 0 |
+| D0 Chuẩn bị thi | – | 8 | 1 |
+| D1 Prompting & Task Execution | 14% | 23 | 16 |
+| D2 Output Evaluation & Validation | 21% | 20 | 2 |
+| D3 Product & Model Selection | 12% | 15 | 4 |
 | D4 Workflow Integration & Solution Design | 16% | 12 | 0 |
 | D5 Configuration & Knowledge Mgmt | 12% | 10 | 0 |
-| D6 Governance, Risk & Responsible Use | 15% | 15 | 0 |
+| D6 Governance, Risk & Responsible Use | 15% | 15 | 4 |
 | D7 Troubleshooting & Optimization | 10% | 13 | 0 |
-| **Tổng** | 100% | **116** | **12** |
+| **Tổng** | 100% | **116** | **27** |
 
 ---
 
 ## D0 Chuẩn bị thi
 
 ### Đề thi · [FAQ chứng chỉ](https://anthropic-partners.skilljar.com/page/faq-certifications)
-- [ ] 0.1 Nắm format: 60 câu, 120 phút, đậu 720/1000
+- [x] 0.1 Nắm format: 60 câu, 120 phút, đậu 720/1000 🟢
 - [ ] 0.2 Đọc hết task statements trong exam guide
 - [ ] 0.3 Làm 3 câu hỏi mẫu trong exam guide
 
 ### Khoá học
 - [ ] 0.4 Hoàn thành Claude 101 + bài kiểm tra cuối khoá · [course](https://anthropic.skilljar.com/)
-- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations)
+- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–6/15 tính đến 25/11)_
 
 ### Thi thử
 - [ ] 0.6 Làm đề thi thử 60 câu / 120 phút (Claude soạn, lưu ở `mock-exams/`)
@@ -42,23 +43,23 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 ## D1 Prompting & Task Execution (14%)
 
 ### 1.1 Cấu trúc prompt
-- [x] 1.1.1 Đủ 4 phần: context, instructions, constraints, expected output _(ghi chú 08/12: Prompting 101 dùng khung chi tiết hơn, 8 phần, xem `lessons/d1-prompt-structure-8-parts.md`)_ · [YT 3:57](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=237s) · [Docs: Be clear and direct](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct) · [AF: Effective prompting](https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques)
-- [ ] 1.1.2 Nêu rõ mục tiêu và người đọc (audience) · [YT 5:40](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=340s)
-- [x] 1.1.3 Đưa ví dụ mẫu (few-shot) để định hình output · [YT 13:07](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=787s) · [Docs: Multishot](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting)
-- [x] 1.1.4 Tách dữ liệu và chỉ dẫn bằng XML tag hoặc heading · [Docs: XML tags](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags) · [YT 8:47](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=527s)
-- [x] 1.1.5 Chỉ định format: độ dài, cấu trúc, giọng văn · [YT 20:04](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=1204s) · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
-- [x] 1.1.6 Gán vai trò (role) khi có ích · [Docs: mục Give Claude a role](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct)
+- [x] 1.1.1 Đủ 4 phần: context, instructions, constraints, expected output _(ghi chú 08/12: Prompting 101 dùng khung chi tiết hơn, 8 phần, xem `lessons/d1-prompt-structure-8-parts.md`)_ 🟢 · [YT 3:57](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=237s) · [Docs: Be clear and direct](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct) · [AF: Effective prompting](https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques)
+- [x] 1.1.2 Nêu rõ mục tiêu và người đọc (audience) 🟡 · [YT 5:40](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=340s)
+- [x] 1.1.3 Đưa ví dụ mẫu (few-shot) để định hình output 🟢 · [YT 13:07](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=787s) · [Docs: Multishot](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting)
+- [x] 1.1.4 Tách dữ liệu và chỉ dẫn bằng XML tag hoặc heading 🟢 · [Docs: XML tags](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags) · [YT 8:47](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=527s)
+- [x] 1.1.5 Chỉ định format: độ dài, cấu trúc, giọng văn 🟡 · [YT 20:04](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=1204s) · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
+- [x] 1.1.6 Gán vai trò (role) khi có ích 🟡 · [Docs: mục Give Claude a role](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct)
 
 ### 1.2 Description (4D) · [AF: Description](https://www.anthropic.com/ai-fluency/description)
-- [x] 1.2.1 Product description: output, format, audience, style
-- [x] 1.2.2 Process description: các bước Claude nên làm
-- [x] 1.2.3 Performance description: cách Claude hành xử khi cộng tác
+- [x] 1.2.1 Product description: output, format, audience, style 🟢
+- [x] 1.2.2 Process description: các bước Claude nên làm 🟡
+- [x] 1.2.3 Performance description: cách Claude hành xử khi cộng tác 🟡
 
 ### 1.3 Delegation (4D) · [AF: Delegation](https://www.anthropic.com/ai-fluency/ai-fluency-delegation)
-- [ ] 1.3.1 Problem awareness: hiểu rõ mục tiêu và khối lượng việc
-- [ ] 1.3.2 Platform awareness: AI làm được gì, không làm được gì · [AF: What is GenAI](https://www.anthropic.com/ai-fluency/deep-dive-1-what-is-generative-ai)
-- [ ] 1.3.3 Task delegation: chia việc giữa người và AI · [AF: Applying Delegation](https://www.anthropic.com/ai-fluency/applying-delegation)
-- [x] 1.3.4 3 chế độ: Automation, Augmentation, Agency · [AF: Framework](https://www.anthropic.com/ai-fluency/overview)
+- [x] 1.3.1 Problem awareness: hiểu rõ mục tiêu và khối lượng việc 🟢
+- [x] 1.3.2 Platform awareness: AI làm được gì, không làm được gì 🟡 · [AF: What is GenAI](https://www.anthropic.com/ai-fluency/deep-dive-1-what-is-generative-ai)
+- [x] 1.3.3 Task delegation: chia việc giữa người và AI 🟢 · [AF: Applying Delegation](https://www.anthropic.com/ai-fluency/applying-delegation)
+- [x] 1.3.4 3 chế độ: Automation, Augmentation, Agency 🟡 · [AF: Framework](https://www.anthropic.com/ai-fluency/overview)
 
 ### 1.4 Chia nhỏ task · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
 - [x] 1.4.1 Tách task lớn thành các bước nối tiếp
@@ -68,7 +69,7 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 ### 1.5 Lặp & cải thiện · [Docs: Intro to prompting](https://docs.claude.com/en/docs/intro-to-prompting)
 - [ ] 1.5.1 Chẩn đoán output yếu: thiếu context, constraint hay ví dụ · [YT 15:55](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=955s)
 - [ ] 1.5.2 Feedback cụ thể thay vì chỉ "làm lại"
-- [ ] 1.5.3 Sửa tiếp trong chat hay viết lại prompt từ đầu
+- [x] 1.5.3 Sửa tiếp trong chat hay viết lại prompt từ đầu 🟢
 
 ### 1.6 Theo loại task · [AF: Effective prompting](https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques)
 - [ ] 1.6.1 Analysis
@@ -88,7 +89,7 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 - [ ] 2.1.5 Audience suitability: hợp người đọc
 
 ### 2.2 Hallucination
-- [ ] 2.2.1 Dấu hiệu: số liệu, tên riêng, trích dẫn không có nguồn
+- [x] 2.2.1 Dấu hiệu: số liệu, tên riêng, trích dẫn không có nguồn 🟡
 - [ ] 2.2.2 Trích dẫn tự tin vẫn phải đối chiếu nguồn gốc
 - [ ] 2.2.3 Giảm rủi ro: cho phép nói "không biết", trích từ tài liệu đưa vào
 
@@ -100,10 +101,11 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 - [ ] 2.3.5 Human review trước khi dùng cho quyết định quan trọng
 
 ### 2.4 Discernment (4D)
+_2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment với Process description 🔴; chưa học bài Discernment nên 2.4.1–2.4.3 chưa tick._
 - [ ] 2.4.1 Product discernment: chất lượng output
 - [ ] 2.4.2 Process discernment: cách Claude suy luận ra kết quả
 - [ ] 2.4.3 Performance discernment: cách Claude hành xử khi cộng tác
-- [x] 2.4.4 Vòng lặp Description ↔ Discernment
+- [x] 2.4.4 Vòng lặp Description ↔ Discernment 🔴
 
 ### 2.5 Tinh chỉnh & trình bày
 - [ ] 2.5.1 So sánh, biên tập nhiều phiên bản output
@@ -129,10 +131,10 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 - [ ] 3.2.5 Trade-off: complexity, quality, speed, cost
 
 ### 3.3 Quản lý context
-- [ ] 3.3.1 Context window và giới hạn
-- [ ] 3.3.2 Tiếp tục chat hay mở chat mới
-- [ ] 3.3.3 Tóm tắt chat dài để chuyển sang chat mới
-- [ ] 3.3.4 Memory ảnh hưởng context thế nào
+- [x] 3.3.1 Context window và giới hạn 🟢
+- [x] 3.3.2 Tiếp tục chat hay mở chat mới 🟢
+- [x] 3.3.3 Tóm tắt chat dài để chuyển sang chat mới 🟢
+- [x] 3.3.4 Memory ảnh hưởng context thế nào 🟢
 - [ ] 3.3.5 Giữ context quan trọng qua Project knowledge hoặc tóm tắt
 
 ---
@@ -196,13 +198,13 @@ Tổng 116 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 ### 6.3 Responsible AI
 - [ ] 6.3.1 Bias
 - [ ] 6.3.2 Misinformation
-- [ ] 6.3.3 Minh bạch: công bố nội dung có AI hỗ trợ
+- [x] 6.3.3 Minh bạch: công bố nội dung có AI hỗ trợ 🟡
 - [ ] 6.3.4 Chịu trách nhiệm với output (accountability)
 
 ### 6.4 Diligence (4D)
-- [ ] 6.4.1 Creation diligence: chọn AI và cách dùng có trách nhiệm
-- [ ] 6.4.2 Transparency diligence: minh bạch vai trò của AI
-- [ ] 6.4.3 Deployment diligence: kiểm chứng trước khi dùng, chia sẻ
+- [x] 6.4.1 Creation diligence: chọn AI và cách dùng có trách nhiệm 🟡
+- [x] 6.4.2 Transparency diligence: minh bạch vai trò của AI 🟡
+- [x] 6.4.3 Deployment diligence: kiểm chứng trước khi dùng, chia sẻ 🟡
 
 ---
 

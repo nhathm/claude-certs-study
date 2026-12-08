@@ -12,13 +12,14 @@ _Cập nhật: 2026-12-08_
 ## Đang học
 
 - **Cert:** Associate – Foundations (CCAO-F)
-- **Vị trí:** D1 Prompting & Task Execution, đã ôn 1.1.x–1.4.x; chuẩn bị sang D2 Output Evaluation
-- **Đã làm:** bài giảng D1 (`lessons/d1-prompting.md`) và bài ôn 4D + cấu trúc 8 phần (`lessons/d1-prompt-structure-8-parts.md`); học một phần khoá AI Fluency (24/11); ôn 4D + Prompting 101 (27/11). Checklist: **12/116** (D1 11/23, D2 1/20), chưa ghi mức tự tin.
-- **Còn vướng:** chưa làm bài tập v1/v2/v3, chưa làm quiz nào; Diligence (Creation / Transparency / Deployment) mới ôn sơ qua.
-- **Bước tiếp theo:** làm bài tập prompt theo 8 phần + 6 câu tự kiểm tra trong 2 bài D1, ghi mức tự tin → học D2 Discernment (21%, domain nặng nhất).
+- **Vị trí:** D1 Prompting & Task Execution — 16/23 mục đã tick (còn 1.4.2, 1.5.1–1.5.2, 1.6.x); chuẩn bị sang D2 Output Evaluation.
+- **Đã làm:** 4 bài giảng (`lessons/d1-prompting.md`, `d1-prompt-structure-8-parts.md`, `d1-ai-fluency-4d.md`, `d3-genai-fundamentals.md`); AI Fluency xong bài 1–6/15; 2 bài tập 4D có chấm; 3 bộ quiz ngắn (`mock-exams/2026-11-quiz-ai-fluency-d1.md`, chưa ghi điểm). Checklist: **27/116** (D0 1, D1 16, D2 2, D3 4, D6 4).
+- **Còn vướng:** Discernment 🔴 (hay nhầm với Process description); Diligence: xoá PII **trước** khi đưa vào AI, nhớ transparency; chưa làm bài tập prompt v1/v2/v3; bài tập AI Fluency bài 6 còn nợ; chưa có điểm quiz nào.
+- **Bước tiếp theo:** bài tập bài 6 (delegation plan) + bài tập prompt v1/v2/v3 → quiz kiểu đề thật D1 (scenario, chọn BEST) → AI Fluency bài 7–9 → bài Discernment (D2, 21%, domain nặng nhất).
 
 ## Còn chờ đồng bộ
 
 Một số thread khác có thể có tiến độ chưa ghi vào repo. Xem `progress.md` của từng cert.
 
 - 2026-12-08: đã gộp thread "Ôn prompting 101 và AI fluency 4D" (27/11).
+- 2026-12-08: đã gộp thread "học Claude cert & hỏi đáp" (24–29/11).

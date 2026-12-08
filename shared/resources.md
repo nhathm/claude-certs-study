@@ -36,7 +36,10 @@ Chỉ ghi link đã kiểm chứng. Mục ⚠️ là bên thứ ba, không chín
 - Chain of thought: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought
 - Intro to prompting: https://docs.claude.com/en/docs/intro-to-prompting
 - Best practices for prompt engineering: https://claude.com/resources/articles/best-practices-for-prompt-engineering
+- Migration guide (prefill bị bỏ từ Claude 4.6+, thay đổi giữa các đời model): https://platform.claude.com/docs/en/about-claude/models/migration-guide
 
 ## ⚠️ Bên thứ ba (luyện thêm, không đảm bảo sát đề)
 
 - claudecertificationguide.com: trang ôn và mock exam không chính thức.
+- open-exam-prep.com/study-guides/anthropic-ccao-f: tóm tắt format CCAO-F (60 câu, 120 phút, 720/1000, $99) và câu luyện tập không chính thức.
+- Nhận xét người đã thi (LinkedIn, 11/2026): CCAO-F dễ nhất trong 4 bài nhưng gây ức chế vì nhiều đáp án nghe đều đúng; thi phán đoán tình huống chứ không phải hướng dẫn sử dụng.

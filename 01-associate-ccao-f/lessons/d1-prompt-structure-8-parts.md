@@ -34,6 +34,7 @@ Ví dụ xuyên suốt: nhờ Claude review một PR Swift.
 - Prompt dài → AI dễ quên chỉ dẫn ở đầu → nhắc lại 1–2 quy tắc quan trọng ở phần 6.
 - Phần 7 tách suy luận khỏi kết quả: tăng chất lượng và giúp mình kiểm tra cách AI suy luận (Process discernment).
 - Qua API có thể **prefill** câu mở đầu của AI (VD `<analysis>`) để ép format.
+  > ⚠️ Ghi chú gộp 08/12: prefill **không còn dùng được từ Claude 4.6+** (trả lỗi 400). Thay bằng structured outputs, chỉ dẫn trong system prompt hoặc `output_config.format`. Xem `d1-prompting.md` mục D và `shared/agents-workflows.md`.
 
 ### Mẹo nhớ
 
