@@ -11,13 +11,13 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 | Domain | Trọng số | Số mục | Đã xong |
 |---|---|---|---|
 | D0 Chuẩn bị thi | – | 8 | 1 |
-| D1 Task Definition & Prompting | 15% | 30 | 16 |
-| D2 Output Evaluation & Quality Control | 20% | 26 | 2 |
-| D3 Capability, Model & Context Selection | 15% | 21 | 4 |
+| D1 Task Definition & Prompting | 15% | 30 | 17 |
+| D2 Output Evaluation & Quality Control | 20% | 26 | 3 |
+| D3 Capability, Model & Context Selection | 15% | 21 | 5 |
 | D4 Workflow Design & Integration | 18% | 18 | 0 |
-| D5 Configuration & Knowledge Mgmt | 15% | 15 | 0 |
-| D6 Responsible Use, Data Protection & Governance | 17% | 18 | 4 |
-| **Tổng** | 100% | **136** | **27** |
+| D5 Configuration & Knowledge Mgmt | 15% | 15 | 1 |
+| D6 Responsible Use, Data Protection & Governance | 17% | 18 | 5 |
+| **Tổng** | 100% | **136** | **32** |
 
 ---
 
@@ -84,7 +84,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 - [ ] 1.7.3 Thiếu hoặc mâu thuẫn constraint _(cũ 7.1.3)_
 - [ ] 1.7.4 Sửa prompt, bổ sung context _(cũ 7.2.1)_
 - [ ] 1.7.5 Tái cấu trúc task _(cũ 7.2.3)_ · [Docs: Chain of thought](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought)
-- [ ] 1.7.6 🆕 Chia deliverable lớn thành các prompt theo giai đoạn, có checkpoint để duyệt
+- [x] 1.7.6 🆕 Chia deliverable lớn thành các prompt theo giai đoạn, có checkpoint để duyệt 🟡
 - [ ] 1.7.7 🆕 Từ output yếu, xác định thiếu phần nào của đặc tả rồi chọn: sửa tiếp, làm lại từ đầu, hay đổi cách tiếp cận
 
 ---
@@ -125,7 +125,7 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 ### 2.6 Quality control (mới trong guide 12/2026)
 - [ ] 2.6.1 🆕 Phân loại output: dùng được ngay / cần sửa / cần người sửa (human correction)
 - [ ] 2.6.2 🆕 Kiểm trích dẫn và chi tiết cụ thể (số liệu, tên) với nguồn gốc
-- [ ] 2.6.3 🆕 Mức độ review theo hậu quả nếu sai, và theo dùng nội bộ hay gửi ra ngoài
+- [x] 2.6.3 🆕 Mức độ review theo hậu quả nếu sai, và theo dùng nội bộ hay gửi ra ngoài 🟡
 - [ ] 2.6.4 🆕 Chọn format output: inline, artifact, structured data, kết quả chạy code, hay Skill document
 - [ ] 2.6.5 Nguồn bịa (hallucinated sources) _(cũ 7.1.5)_ · [AF: Discernment](https://www.anthropic.com/ai-fluency/discernment)
 - [ ] 2.6.6 Đổi format output _(cũ 7.2.2)_ · [YT 20:04](https://www.youtube.com/watch?v=ysPbXH0LpIE&t=1204s)
@@ -158,7 +158,7 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 ### 3.4 Capability, effort & memory (mới trong guide 12/2026)
 - [ ] 3.4.1 🆕 Chọn tổ hợp capability task cần (search, research, artifact, connector, Skill, code execution…)
 - [ ] 3.4.2 🆕 Chọn model tier **và effort level** theo chất lượng, tốc độ, chi phí
-- [ ] 3.4.3 🆕 Xem, sửa, xoá memory; khi nào dùng incognito chat
+- [x] 3.4.3 🆕 Xem, sửa, xoá memory; khi nào dùng incognito chat 🟡
 - [ ] 3.4.4 Context overload: chat quá dài _(cũ 7.1.6)_
 - [ ] 3.4.5 Sai cách tiếp cận: sai feature hoặc model _(cũ 7.1.7)_
 - [ ] 3.4.6 Đổi feature hoặc model _(cũ 7.2.4)_
@@ -217,7 +217,7 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 - [ ] 5.4.1 🆕 Mỗi yêu cầu đặt vào đâu: instructions, knowledge hay Skill
 - [ ] 5.4.2 🆕 Chọn upload hay connector; giữ knowledge luôn mới
 - [ ] 5.4.3 🆕 Viết instructions cố định để việc lặp lại cho kết quả đồng đều
-- [ ] 5.4.4 🆕 Truy nguyên chất lượng giảm: do instructions, knowledge cũ, phiên bản Skill hay memory
+- [x] 5.4.4 🆕 Truy nguyên chất lượng giảm: do instructions, knowledge cũ, phiên bản Skill hay memory 🟡
 - [ ] 5.4.5 Knowledge cũ / stale files _(cũ 7.1.4)_
 
 ---
@@ -248,6 +248,6 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 - [x] 6.4.3 Deployment diligence: kiểm chứng trước khi dùng, chia sẻ 🟡
 
 ### 6.5 Phân loại & bảo vệ dữ liệu (mới trong guide 12/2026)
-- [ ] 6.5.1 🆕 Phân loại use case: phù hợp / phù hợp nếu có safeguard / không phù hợp
+- [x] 6.5.1 🆕 Phân loại use case: phù hợp / phù hợp nếu có safeguard / không phù hợp 🟡
 - [ ] 6.5.2 🆕 De-identify dữ liệu nhạy cảm **trước khi upload**; thiết lập memory controls
 - [ ] 6.5.3 🆕 Phân biệt thiếu policy (policy gap) với thiếu đào tạo (training gap) và chọn cách sửa tương ứng
