@@ -1,0 +1,42 @@
+# Nguồn học chung
+
+Chỉ ghi link đã kiểm chứng. Mục ⚠️ là bên thứ ba, không chính thức.
+
+## Khoá học chính thức (Anthropic Academy, miễn phí, có certificate)
+
+| Khoá | Link | Dùng cho |
+|---|---|---|
+| Claude 101 | https://anthropic.skilljar.com/ | Associate (D3, D5) |
+| AI Fluency: Framework & Foundations (14 bài, ~1,1 giờ video) | https://anthropic.skilljar.com/ai-fluency-framework-foundations | Associate (D1, D2, D4, D6) |
+| Building with the Claude API | https://anthropic.skilljar.com/ | Developer, Architect |
+| Introduction to Model Context Protocol | https://anthropic.skilljar.com/ | Developer, Architect |
+| Claude Code in Action | https://anthropic.skilljar.com/ | Architect |
+
+## Bài học AI Fluency (bản đọc trên web)
+
+- Framework 4D: https://www.anthropic.com/ai-fluency/overview
+- What is Generative AI: https://www.anthropic.com/ai-fluency/deep-dive-1-what-is-generative-ai
+- Delegation: https://www.anthropic.com/ai-fluency/ai-fluency-delegation
+- Applying Delegation: https://www.anthropic.com/ai-fluency/applying-delegation
+- Description: https://www.anthropic.com/ai-fluency/description
+- Effective prompting techniques: https://www.anthropic.com/ai-fluency/deep-dive-2-effective-prompting-techniques
+- Discernment: https://www.anthropic.com/ai-fluency/discernment
+
+## YouTube (kênh Anthropic)
+
+- **Prompting 101 | Code w/ Claude** (~24 phút): https://www.youtube.com/watch?v=ysPbXH0LpIE
+  - 3:57 Prompt structure · 5:40 Task context · 8:47 Background detail · 13:07 Examples · 15:55 Reminders · 20:04 Output formatting
+- Video khoá AI Fluency: tìm "AI Fluency Anthropic" trên YouTube (hợp để nghe khi lái xe).
+
+## Docs prompt engineering
+
+- Be clear and direct (có mục Give Claude a role): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct
+- Multishot prompting: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting
+- Use XML tags: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags
+- Chain of thought: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought
+- Intro to prompting: https://docs.claude.com/en/docs/intro-to-prompting
+- Best practices for prompt engineering: https://claude.com/resources/articles/best-practices-for-prompt-engineering
+
+## ⚠️ Bên thứ ba (luyện thêm, không đảm bảo sát đề)
+
+- claudecertificationguide.com: trang ôn và mock exam không chính thức.
