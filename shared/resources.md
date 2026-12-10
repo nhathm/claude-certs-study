@@ -48,3 +48,5 @@ Chỉ ghi link đã kiểm chứng. Mục ⚠️ là bên thứ ba, không chín
 - Nhận xét người đã thi (LinkedIn, 11/2026): CCAO-F dễ nhất trong 4 bài nhưng gây ức chế vì nhiều đáp án nghe đều đúng; thi phán đoán tình huống chứ không phải hướng dẫn sử dụng.
 
 - Repo cộng đồng Amey-Thakur/CLAUDE-CERTIFICATIONS (exam guide PDF v1.1 cả 5 cert, câu luyện, mock): bản chép ở `shared/external/amey-thakur-claude-certifications/` (xem NGUON.md) · https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
+
+- CCAO-F Prep Course (Partner Academy, 8 module ~6,5h): https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations — Platform & Model 59′ · Prompting 53′ · Evaluating Output 74′ · Workflow Integration 63′ · Configuration 47′ · Governance 55′ · Troubleshooting 30′ · Summary 8′

@@ -19,7 +19,8 @@ _Cập nhật: 2026-12-10_
 - **Đã làm:** 5 bài giảng (thêm `lessons/d4-delegation-workflow-redesign.md` 10/12); AI Fluency xong bài 1–6/14 **kể cả bài tập bài 6**. Checklist: **36/136** (D0 1, D1 17, D2 3, D3 5, D4 4, D5 1, D6 5). Điểm: mini đề 08/12 **4/5**; quiz 10/12 Delegation **3/4**, D4 **5/5** (câu tự soạn, dễ hơn đề thật).
 - **Tài liệu mới:** exam guide CCAO-F **v1.1 chính thức** (PDF) + 35 câu luyện + 3 mock, chép từ repo cộng đồng Amey-Thakur vào `shared/external/amey-thakur-claude-certifications/` (xem `NGUON.md`). Quiz từ nay ra bằng tiếng Anh, kiểu đề thật.
 - **Còn vướng:** Discernment 🔴; hay quên phần người giữ khi chia việc (over-delegation); Diligence: xoá PII **trước** khi đưa vào AI; chưa làm bài tập prompt v1/v2/v3.
-- **Bước tiếp theo (lịch 7 ngày, 10–16/12):** đối chiếu task statements guide v1.1 với `checklist.md` → T6 D2 → T7 D3 → CN D5 → T2 D6 → T3 mock 1+2 bấm giờ + 3 câu mẫu chính thức → T4 16/12 mock khó 30 câu, ≥80% thì đặt lịch thi.
+- **Khoá chính:** [CCAO-F Prep Course](https://anthropic-partners.skilljar.com/path/claude-certified-associate-foundations) trên Partner Academy (8 module, ~6,5 giờ, miễn phí, map 1:1 với 6 domain; Rio cần tự bấm Register). Prerequisite khuyến nghị: Claude 101, AI Fluency, AI Capabilities and Limitations.
+- **Bước tiếp theo (lịch 7 ngày, 10–16/12):** T5 10/12 module Workflow Integration (D4) → T6 Evaluating & Validating Output (D2) + AI Fluency bài Discernment → T7 Platform & Model (D3) + Prompting (D1, lướt) → CN Configuration (D5) + tự dựng 1 Project có instructions, knowledge, Skill → T2 Governance (D6) + Troubleshooting → T3 Course Summary + mock 1+2 bấm giờ + 3 câu mẫu chính thức → T4 16/12 mock khó 30 câu, ≥80% thì đặt lịch thi.
 
 ## Còn chờ đồng bộ
 
