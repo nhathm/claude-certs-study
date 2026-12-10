@@ -27,3 +27,4 @@ Một số thread khác có thể có tiến độ chưa ghi vào repo. Xem `pro
 - 2026-12-08: đã gộp thread "Ôn prompting 101 và AI fluency 4D" (27/11).
 - 2026-12-08: đã gộp thread "học Claude cert & hỏi đáp" (24–29/11).
 - 2026-12-10: rà thread "Đồng bộ tiến độ ôn thi vào repo" (project "Ôn thi chứng chỉ Claude") và Sheet checklist: **không có tiến độ mới**. Sheet vẫn là bản cũ (116 mục, 7 domain, chưa tick mục nào), lệch so với `checklist.md` (136 mục, 32 đã tick); giữ repo làm nguồn chuẩn.
+- 2026-12-10: rà lại 2 chat chia sẻ ("học Claude cert & hỏi đáp", "Ôn prompting 101 và AI fluency 4D"): toàn bộ đã có trong repo từ lần gộp 08/12, không có gì mới. Từ nay học tập trung trong project "Ôn thi chứng chỉ Claude", repo này vẫn là nguồn chuẩn.
