@@ -11,13 +11,13 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 | Domain | Trọng số | Số mục | Đã xong |
 |---|---|---|---|
 | D0 Chuẩn bị thi | – | 8 | 1 |
-| D1 Task Definition & Prompting | 15% | 30 | 17 |
+| D1 Task Definition & Prompting | 15% | 30 | 18 |
 | D2 Output Evaluation & Quality Control | 20% | 26 | 3 |
 | D3 Capability, Model & Context Selection | 15% | 21 | 5 |
 | D4 Workflow Design & Integration | 18% | 18 | 4 |
 | D5 Configuration & Knowledge Mgmt | 15% | 15 | 1 |
 | D6 Responsible Use, Data Protection & Governance | 17% | 18 | 5 |
-| **Tổng** | 100% | **136** | **36** |
+| **Tổng** | 100% | **136** | **37** |
 
 ---
 
@@ -30,7 +30,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### Khoá học
 - [ ] 0.4 Hoàn thành Claude 101 + bài kiểm tra cuối khoá · [course](https://anthropic.skilljar.com/)
-- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–8/14, project xuyên khoá = bộ ôn D2, tính đến 10/12)_
+- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–9/14, project xuyên khoá = bộ ôn D2, tính đến 10/12)_
 
 ### Thi thử
 - [ ] 0.6 Làm đề thi thử 70 câu / 120 phút (Claude soạn, lưu ở `mock-exams/`)
@@ -64,7 +64,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### 1.4 Chia nhỏ task · [Best practices](https://claude.com/resources/articles/best-practices-for-prompt-engineering)
 - [x] 1.4.1 Tách task lớn thành các bước nối tiếp
-- [ ] 1.4.2 Yêu cầu outline/plan trước khi làm chi tiết
+- [x] 1.4.2 Yêu cầu outline/plan trước khi làm chi tiết 🟢
 - [x] 1.4.3 Cho Claude suy luận từng bước trước khi kết luận · [Docs: Chain of thought](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/chain-of-thought)
 
 ### 1.5 Lặp & cải thiện · [Docs: Intro to prompting](https://docs.claude.com/en/docs/intro-to-prompting)
