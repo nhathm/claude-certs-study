@@ -30,7 +30,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### Khoá học
 - [ ] 0.4 Hoàn thành Claude 101 + bài kiểm tra cuối khoá · [course](https://anthropic.skilljar.com/)
-- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–7/14, project xuyên khoá = bộ ôn D2, tính đến 10/12)_
+- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–8/14, project xuyên khoá = bộ ôn D2, tính đến 10/12)_
 
 ### Thi thử
 - [ ] 0.6 Làm đề thi thử 70 câu / 120 phút (Claude soạn, lưu ở `mock-exams/`)
@@ -53,8 +53,8 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### 1.2 Description (4D) · [AF: Description](https://www.anthropic.com/ai-fluency/description)
 - [x] 1.2.1 Product description: output, format, audience, style 🟢
-- [x] 1.2.2 Process description: các bước Claude nên làm 🟡
-- [x] 1.2.3 Performance description: cách Claude hành xử khi cộng tác 🟡
+- [x] 1.2.2 Process description: các bước Claude nên làm 🔴 _(10/12: nhầm Process với Product khi gọi tên)_
+- [x] 1.2.3 Performance description: cách Claude hành xử khi cộng tác 🟡 _(viết được, gọi tên còn nhầm)_
 
 ### 1.3 Delegation (4D) · [AF: Delegation](https://www.anthropic.com/ai-fluency/ai-fluency-delegation)
 - [x] 1.3.1 Problem awareness: hiểu rõ mục tiêu và khối lượng việc 🟢
