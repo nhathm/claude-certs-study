@@ -15,10 +15,11 @@ _Cập nhật: 2026-12-10_
 ## Đang học
 
 - **Cert:** Associate – Foundations (CCAO-F) — **đề mới từ 07/12/2026**: 70 câu (60 tính điểm), 6 domain (D7 cũ đã gộp vào các domain khác). Repo đã cập nhật theo guide v1.1 ngày 08/12 (nguồn bên thứ ba, cần đối chiếu PDF chính thức).
-- **Vị trí:** D1 Task Definition & Prompting — 16/30 mục đã tick (còn 1.4.2, 1.5.1–1.5.2, 1.6.x, mục 1.7 chẩn đoán prompt); chuẩn bị sang D2 Output Evaluation & Quality Control (20%).
-- **Đã làm:** 4 bài giảng (`lessons/d1-prompting.md`, `d1-prompt-structure-8-parts.md`, `d1-ai-fluency-4d.md`, `d3-genai-fundamentals.md`); AI Fluency xong bài 1–6/15; 2 bài tập 4D có chấm; 3 bộ quiz ngắn (`mock-exams/2026-11-quiz-ai-fluency-d1.md`, chưa ghi điểm). Checklist: **32/136** (D0 1, D1 17, D2 3, D3 5, D5 1, D6 5). Mini đề 5 câu theo guide mới (08/12): **4/5**, sai câu incognito.
-- **Còn vướng:** Discernment 🔴 (hay nhầm với Process description); Diligence: xoá PII **trước** khi đưa vào AI, nhớ transparency; chưa làm bài tập prompt v1/v2/v3; bài tập AI Fluency bài 6 còn nợ; chưa có điểm quiz nào.
-- **Bước tiếp theo:** tải exam guide v1.1 "Effective December 7, 2026" trên Partner Academy để đối chiếu → bài tập bài 6 (delegation plan) + bài tập prompt v1/v2/v3 → quiz kiểu đề thật D1 (scenario, chọn BEST) → AI Fluency bài 7–9 → bài Discernment (D2, 20%, domain nặng nhất).
+- **Vị trí:** D1 gần xong (17/30); D4 mới tick 4/18 (Delegation + workflow redesign). Tiếp theo D2 Output Evaluation (20%, nặng nhất).
+- **Đã làm:** 5 bài giảng (thêm `lessons/d4-delegation-workflow-redesign.md` 10/12); AI Fluency xong bài 1–6/14 **kể cả bài tập bài 6**. Checklist: **36/136** (D0 1, D1 17, D2 3, D3 5, D4 4, D5 1, D6 5). Điểm: mini đề 08/12 **4/5**; quiz 10/12 Delegation **3/4**, D4 **5/5** (câu tự soạn, dễ hơn đề thật).
+- **Tài liệu mới:** exam guide CCAO-F **v1.1 chính thức** (PDF) + 35 câu luyện + 3 mock, chép từ repo cộng đồng Amey-Thakur vào `shared/external/amey-thakur-claude-certifications/` (xem `NGUON.md`). Quiz từ nay ra bằng tiếng Anh, kiểu đề thật.
+- **Còn vướng:** Discernment 🔴; hay quên phần người giữ khi chia việc (over-delegation); Diligence: xoá PII **trước** khi đưa vào AI; chưa làm bài tập prompt v1/v2/v3.
+- **Bước tiếp theo (lịch 7 ngày, 10–16/12):** đối chiếu task statements guide v1.1 với `checklist.md` → T6 D2 → T7 D3 → CN D5 → T2 D6 → T3 mock 1+2 bấm giờ + 3 câu mẫu chính thức → T4 16/12 mock khó 30 câu, ≥80% thì đặt lịch thi.
 
 ## Còn chờ đồng bộ
 

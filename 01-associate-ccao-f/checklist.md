@@ -14,10 +14,10 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 | D1 Task Definition & Prompting | 15% | 30 | 17 |
 | D2 Output Evaluation & Quality Control | 20% | 26 | 3 |
 | D3 Capability, Model & Context Selection | 15% | 21 | 5 |
-| D4 Workflow Design & Integration | 18% | 18 | 0 |
+| D4 Workflow Design & Integration | 18% | 18 | 4 |
 | D5 Configuration & Knowledge Mgmt | 15% | 15 | 1 |
 | D6 Responsible Use, Data Protection & Governance | 17% | 18 | 5 |
-| **Tổng** | 100% | **136** | **32** |
+| **Tổng** | 100% | **136** | **36** |
 
 ---
 
@@ -30,7 +30,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### Khoá học
 - [ ] 0.4 Hoàn thành Claude 101 + bài kiểm tra cuối khoá · [course](https://anthropic.skilljar.com/)
-- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–6/15 tính đến 25/11)_
+- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–6/14, gồm bài tập bài 6, tính đến 10/12)_
 
 ### Thi thử
 - [ ] 0.6 Làm đề thi thử 70 câu / 120 phút (Claude soạn, lưu ở `mock-exams/`)
@@ -176,7 +176,7 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 - [ ] 4.2.1 Research & planning
 - [ ] 4.2.2 Cải tiến quy trình
 - [ ] 4.2.3 Phát triển giải pháp, tinh chỉnh lặp
-- [ ] 4.2.4 Giữ bước review, approval, escalation
+- [x] 4.2.4 Giữ bước review, approval, escalation 🟡
 - [ ] 4.2.5 Chuẩn hoá prompt/template tái sử dụng
 
 ### 4.3 Stakeholder
@@ -187,9 +187,9 @@ _2.4.4 tick từ thread 27/11. Qua bài tập 25/11 Rio hay nhầm Discernment v
 
 ### 4.4 Workflow có thể bàn giao (mới trong guide 12/2026)
 - [ ] 4.4.1 🆕 Chạy một deliverable từ yêu cầu → nghiên cứu có trích dẫn → phân tích → kế hoạch
-- [ ] 4.4.2 🆕 Gắn nhãn từng bước: AI-executed / human-retained / human-reviewed
-- [ ] 4.4.3 🆕 Xây workflow lặp lại được mà đồng nghiệp có thể tiếp quản
-- [ ] 4.4.4 🆕 Giải thích cho stakeholder Claude làm tốt gì, giới hạn gì, không thổi phồng
+- [x] 4.4.2 🆕 Gắn nhãn từng bước: AI-executed / human-retained / human-reviewed 🟢 · bài `lessons/d4-delegation-workflow-redesign.md`
+- [x] 4.4.3 🆕 Xây workflow lặp lại được mà đồng nghiệp có thể tiếp quản 🟡 _(mới qua 1 câu quiz, chưa học Projects/Skills)_
+- [x] 4.4.4 🆕 Giải thích cho stakeholder Claude làm tốt gì, giới hạn gì, không thổi phồng 🟡
 - [ ] 4.4.5 Dùng feedback để cải tiến workflow _(cũ 7.3.1)_
 - [ ] 4.4.6 Tăng hiệu quả và độ tin cậy _(cũ 7.3.2)_
 
