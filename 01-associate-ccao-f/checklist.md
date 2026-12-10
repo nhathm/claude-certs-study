@@ -30,7 +30,7 @@ Tổng 136 mục. Link viết tắt: **AF** = AI Fluency, **YT** = Prompting 101
 
 ### Khoá học
 - [ ] 0.4 Hoàn thành Claude 101 + bài kiểm tra cuối khoá · [course](https://anthropic.skilljar.com/)
-- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–6/14, gồm bài tập bài 6, tính đến 10/12)_
+- [ ] 0.5 Hoàn thành AI Fluency: Framework & Foundations + bài kiểm tra · [course](https://anthropic.skilljar.com/ai-fluency-framework-foundations) _(đang học: xong bài 1–7/14, project xuyên khoá = bộ ôn D2, tính đến 10/12)_
 
 ### Thi thử
 - [ ] 0.6 Làm đề thi thử 70 câu / 120 phút (Claude soạn, lưu ở `mock-exams/`)
